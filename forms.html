@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration form</title>
+</head>
+<body style="text-align: center">
+    <h1 style="text-align: center" >Registration Form</h1>
+    <form action="#" method="post">
+
+        <input type="text" name="Full Name" placeholder="Full Name"><br><br>
+
+        <input type="email" name="Email" placeholder="Email"><br><br>
+
+        <input type="Password" name="Password" Placeholder="Password" minlength="6"><br><br>
+
+        <lablel>Gender:</lablel><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>  
+
+        <input type="radio" id="transgender" name="gender" value="transgender">
+        <label for="transgender">Transgender</label><br><br>
+
+        <select id="country" name="country">
+        <option value="">Select Country</option>
+        <option value="india">India</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+        <option value="australia">Australia</option>
+        <option value="canada">Canada</option>
+        </select><br><br>
+
+        <select id="state" name="state">
+        <option value="">Select State</option>
+        <option value="andhra pradesh">ANDHRA PRADESH</option>
+        <option value="telangana">TELANGANA</option>
+        <option value="kerala">KERALA</option>
+        <option value="karnataka">Karnataka</option>
+        <option value="tamilnadu">Tamilnadu</option>
+        </select><br><br>
+
+        <select id="course" name="course">
+        <option value="">Select Course</option>
+        <option value="bca">BCA</option>
+        <option value="bsc">BSC</option>
+        <option value="bcom">BCOM</option>
+        <option value="ba">BA</option>
+        <option value="btech">BTECH</option>
+        </select><br><br>
+
+        <input type="date" name="Date Of Birth" placeholder="Date Of Birth"><br><br>
+
+        <input type="tel" name="phone Number" pattern="[0-9]{10}" placeholder="Phone Number"><br><br>
+
+        <textarea type="Address" name="Address" placeholder="Address" rows="1" cols="10"></textarea><br><br>
+
+        <input type="submit" value="submit"><br><br>
+        <input type="reset" value="Reset">
+    </form>
+    </body>
+</html>
